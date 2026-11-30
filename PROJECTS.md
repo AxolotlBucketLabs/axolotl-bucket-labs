@@ -53,7 +53,7 @@ These declarations record supported user-facing behavior. They do not list every
 
 ## Current project registry
 
-The organization currently has 26 active repositories in the registry.
+The organization currently has 27 active repositories in the registry.
 
 Project assignments may narrow the organization role defaults. The registry below records each project's declared access.
 
@@ -67,6 +67,7 @@ Project assignments may narrow the organization role defaults. The registry belo
 | [`BedrockCatalog`](https://github.com/AxolotlBucketLabs/BedrockCatalog) | Tool | None | NhanAZ with `Admin` |
 | [`Commando`](https://github.com/AxolotlBucketLabs/Commando) | Library | Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`CustomAlerts`](https://github.com/AxolotlBucketLabs/CustomAlerts) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain`, pupggers with `Maintain` |
+| [`Customies`](https://github.com/AxolotlBucketLabs/Customies) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`DevTools`](https://github.com/AxolotlBucketLabs/DevTools) | Tool, Plugin | Plugin, CLI, GitHub Action, Reusable workflow | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`EconomyProviderAPI`](https://github.com/AxolotlBucketLabs/EconomyProviderAPI) | Library, Plugin | Virion, Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`FormAPI`](https://github.com/AxolotlBucketLabs/FormAPI) | Library, Plugin | Composer, Virion, Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
