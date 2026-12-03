@@ -27,7 +27,7 @@ Read this reference only when the user asks to prepare a public release, submit 
 ## Target and compatibility
 
 - Release only against a stable, explicitly supported API target unless the destination has an experimental channel.
-- For Axolotl-PM, state clearly that it is the target. Do not copy a policy that bans unofficial forks. Separate and test Axolotl-PM and upstream PocketMine-MP compatibility claims.
+- Treat Axolotl-PM as the expected server target for AxolotlBucketLabs releases. Mention upstream PocketMine-MP only when the project intentionally supports it, and verify that compatibility separately.
 - Keep plugin name, manifest name, release name, namespace, and artifact name consistent. Do not put version numbers such as `-PM5` in the plugin name.
 
 ## User-facing documentation

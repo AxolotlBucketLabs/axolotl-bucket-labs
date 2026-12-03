@@ -8,9 +8,9 @@ Resolve decisions in this order:
 
 1. Explicit user requirements.
 2. Existing repository behavior and build configuration.
-3. The locked Axolotl-PM/PocketMine source and declared PHP/API constraints.
-4. Axolotl-PM and DevTools conventions.
-5. General PMMP/PHP best practice.
+3. The exact source revision for the declared server target and its PHP/API constraints.
+4. Axolotl-PM and DevTools conventions for Axolotl-PM targets.
+5. Upstream PocketMine-MP source or general PHP guidance when it matches the target or helps a scoped comparison.
 
 Do not replace an existing local convention merely because another style is more familiar.
 
@@ -37,7 +37,8 @@ Inspect `composer.json`, `virion.yml`, `plugin.yml`, README installation instruc
 Write down the facts that matter to implementation:
 
 - Record the PHP version and extensions.
-- Record the Axolotl-PM or PocketMine package and exact locked revision.
+- Record the server package and exact locked revision. For AxolotlBucketLabs server projects, expect the Axolotl-PM source repository, `axolotl-pm/PocketMine-MP`.
+- Record upstream `pmmp/PocketMine-MP` only when the project explicitly supports it or the task requires source comparison.
 - Record the API version floor and any upper bound.
 - Record the DevTools or VirionTools revision.
 - Record supported modes such as Composer consumption, shared virion loading, standalone plugin installation, CLI use, or GitHub Actions integration.
@@ -52,7 +53,7 @@ Before using a symbol or changing behavior, establish its source of truth.
 
 - Search the locked dependency, checked-out server source, vendor tree, or generated signature for the exact class, method, event, constant, manifest field, and return type.
 - Search existing repository call sites and tests for the established usage. Prefer a proven local pattern when it matches the current contract.
-- When Axolotl-PM and PocketMine-MP look similar, compare the exact namespace, signature, lifecycle timing, return value, exception behavior, and supported version instead of copying the upstream implementation.
+- For AxolotlBucketLabs projects, verify any upstream PocketMine-MP implementation against the locked Axolotl-PM source before using it. For external projects, verify behavior against their declared target. Compare namespaces, signatures, lifecycle timing, return values, exceptions, and supported versions.
 - Identify the invariant that the code relies on, such as ownership, event order, thread boundary, shading boundary, persistence format, or cleanup responsibility.
 - If a symbol appears only in a prompt, a general memory, or an unrelated example, treat it as unverified until the repository or locked dependency confirms it.
 

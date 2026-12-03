@@ -1,11 +1,11 @@
 ---
 name: axolotl-bucket-labs
-description: "Develop and maintain Axolotl-PM and PocketMine-MP plugins, virions, and PHP libraries, and manage AxolotlBucketLabs repositories. Apply organization policy only to repositories owned by AxolotlBucketLabs."
+description: "Develop and maintain Axolotl-PM plugins, virions, PHP libraries, and server core code. Apply upstream PocketMine-MP guidance to external projects that target it or explicit compatibility work, and manage AxolotlBucketLabs repositories."
 ---
 
 # AxolotlBucketLabs
 
-Use this skill for technical work on Axolotl-PM and PocketMine-MP projects, plus organization maintenance for AxolotlBucketLabs. Keep one skill entry point and apply organization policy only when the target belongs to the organization.
+Use this skill primarily for Axolotl-PM technical work and AxolotlBucketLabs organization maintenance. Use upstream PocketMine-MP as a source comparison or follow its guidance for external projects that target it. Apply organization policy only when the target belongs to AxolotlBucketLabs.
 
 ## AI agent collaboration
 
@@ -13,13 +13,15 @@ For AxolotlBucketLabs-owned repositories, AI agents are regular collaborators an
 
 ## Determine the target
 
+- For AxolotlBucketLabs-owned server projects, Axolotl-PM is the default target. Its source repository is named `axolotl-pm/PocketMine-MP`. Do not mistake that repository name for the upstream `pmmp/PocketMine-MP` project.
+- Use upstream PocketMine-MP as a comparison source unless the task or repository explicitly requires compatibility with it. Verify upstream compatibility separately.
 - Before applying organization policy or deciding whether to add an `AGENTS.md` pointer, verify the intended push target's owner from its Git remote and confirm it on GitHub when needed. Treat a fork under another account as an external repository, even when its upstream belongs to AxolotlBucketLabs.
 - If no push target is configured or the owner is unclear, resolve the target before adding organization guidance. Do not infer ownership from the local folder, access rights, or the task request.
-- For repositories outside AxolotlBucketLabs, use only the technical guidance relevant to the requested Axolotl-PM or PocketMine-MP work. Do not copy organization roles, permissions, Discord links, badges, or repository policy into an external project.
-- Treat the current repository's instructions, source, dependencies, tests, and workflow as authoritative. Use Axolotl-PM and PocketMine-MP guidance where it fits the target.
+- For repositories outside AxolotlBucketLabs, follow the server target they actually support. Do not copy organization roles, permissions, Discord links, badges, or repository policy into an external project.
+- Treat the current repository's instructions, source, dependencies, tests, and workflow as authoritative.
 - Classify a project by its purpose and supported integration modes. A library is a reusable-code role. Composer and Virion are distinct consumption and packaging modes, while a plugin is an independently useful server component. A project may support more than one. Follow [project-model.md](references/project-model.md) instead of inferring the role from a single manifest.
 - Identify a plugin by its `plugin.yml`, `PluginBase` entry point, commands, listeners, resources, or server lifecycle behavior. An API exposed by an installed plugin does not automatically make that project a library.
-- Treat a PocketMine-MP core checkout as a separate code target from a plugin. Apply its core-specific guidance only to core source and tooling.
+- Treat the Axolotl-PM core checkout as a separate code target from a plugin. Apply [axolotl-pm-core-style.md](references/axolotl-pm-core-style.md) only to Axolotl-PM core source and tooling.
 
 ## Route to relevant guidance
 
@@ -31,7 +33,7 @@ Read only the references needed for the current task.
 - Read [plugin-workflow.md](references/plugin-workflow.md) for plugin lifecycle, commands, events, configuration, resources, and permissions.
 - Read [virion-workflow.md](references/virion-workflow.md) for library APIs, `virion.yml`, shading, dependencies, and consumer integration.
 - Read [style-and-naming.md](references/style-and-naming.md) for PHP style and names in plugins and reusable libraries.
-- Read [pocketmine-core-style.md](references/pocketmine-core-style.md) only when changing PocketMine-MP core source or repository tooling.
+- Read [axolotl-pm-core-style.md](references/axolotl-pm-core-style.md) only when changing Axolotl-PM core source or repository tooling.
 - Read [quality-and-security-rules.md](references/quality-and-security-rules.md) for runtime behavior, dependencies, data handling, security, testing, or performance work.
 - Read [devtools-workflow.md](references/devtools-workflow.md) when folder loading, shared virions, PHAR packaging, extraction, or DevTools-backed CI is involved.
 - Read [readme-release.md](references/readme-release.md), [repository-lifecycle.md](references/repository-lifecycle.md), [repository-publishing.md](references/repository-publishing.md), and [writing-style.md](references/writing-style.md) for the documentation, repository, and release surfaces touched by the task.
@@ -41,7 +43,7 @@ Read only the references needed for the current task.
 
 ## Keep this guidance discoverable
 
-- At the start of a substantive write task in an Axolotl-PM or PocketMine-MP project, inspect the repository's root and applicable `AGENTS.md` files.
+- At the start of a substantive task using this skill, inspect the repository's root and applicable `AGENTS.md` or `CLAUDE.md` files.
 - Before creating or changing a root `AGENTS.md`, verify the owner of the intended push target as described in [Determine the target](#determine-the-target).
 - If the target repository is owned by AxolotlBucketLabs, make sure its root `AGENTS.md` points to this skill and its writing style reference. Add a concise section if the file exists without the pointer, or create a short root file when it is missing.
 - If the target is outside AxolotlBucketLabs, do not add an `AGENTS.md` or this skill pointer for a one-off contribution, code update, fork, or access request. For a project the user created, adopted, or actively maintains, follow their standing workspace instructions about adding a technical skill pointer. Keep that pointer limited to Axolotl-PM or PocketMine-MP guidance and writing style. Do not copy organization roles, permissions, branding, Discord links, or repository policy.
@@ -54,7 +56,7 @@ Use this short section when adding the guidance:
 ```markdown
 ## Axolotl-PM agent guidance
 
-Use the [AxolotlBucketLabs skill](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/blob/main/SKILL.md) for Axolotl-PM and PocketMine-MP plugin, virion, and PHP library work. Read its [writing style](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/blob/main/references/writing-style.md) before writing human-facing prose.
+Use the [AxolotlBucketLabs skill](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/blob/main/SKILL.md) for Axolotl-PM plugin, virion, PHP library, and server core work. Read its [writing style](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/blob/main/references/writing-style.md) before writing human-facing prose.
 
 Write natural, complete sentences. Do not use em dash or en dash punctuation or semicolons in prose. Avoid unnecessary `Label: content` phrasing. Use Markdown inline code for technical names and paths.
 ```

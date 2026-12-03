@@ -12,7 +12,7 @@ Inspect and preserve the repository's `virion.yml` contract, especially:
 
 - Confirm the `name` and version.
 - Confirm the `antigen` namespace.
-- Confirm Axolotl-PM or PocketMine API and PHP constraints.
+- Confirm the server API and PHP constraints. AxolotlBucketLabs virions target Axolotl-PM by default. Record upstream PocketMine-MP compatibility only when the project explicitly supports it.
 - Confirm library dependencies.
 - Confirm any resource or build metadata required by the target DevTools or VirionTools version.
 

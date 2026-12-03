@@ -20,7 +20,7 @@ Do not add `resources/`, tests, Composer, or a new framework just because a hist
 - Keep `onEnable()` focused on loading configuration, creating services, registering listeners/commands, and scheduling required tasks.
 - Use `onDisable()` to close database connections, cancel or release resources, unregister generated packs, and flush state when the API requires it.
 - Prefer focused command, listener, task, storage, and service classes once the entry point becomes difficult to reason about.
-- Register listeners and commands using the target Axolotl-PM/PocketMine API confirmed during discovery.
+- For AxolotlBucketLabs plugins, register listeners and commands against the Axolotl-PM API confirmed during discovery. For external projects or explicit dual-target support, check and test the declared target APIs separately.
 - Do not do blocking I/O on the server thread unless the repository and operation make that safe.
 - Treat event cancellation, priority, and ordering as part of the plugin contract.
 

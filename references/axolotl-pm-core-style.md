@@ -1,6 +1,6 @@
-# PocketMine-MP core coding guidance
+# Axolotl-PM core coding guidance
 
-Apply this reference only when the target is the PocketMine-MP core repository or its repository tooling. The current checkout remains authoritative.
+Apply this reference only when changing the Axolotl-PM server core at `axolotl-pm/PocketMine-MP` or its repository tooling. The repository name reflects its PocketMine-MP origins. This guidance is for the Axolotl-PM fork, not the upstream `pmmp/PocketMine-MP` project. The current checkout remains authoritative.
 
 ## Api Compatibility
 
@@ -114,7 +114,7 @@ Respect the thread boundary and lifecycle owner. A thread crash, async-task fail
 
 ## Evidence Index
 
-The initial audit ledger was generated from the fixed PocketMine-MP baseline used by this skill. The published skill keeps the resulting guidance in its routed references and fixed upstream links. A future audit may publish a new machine-readable ledger under `audit-output/` when the release needs the full evidence bundle.
+The initial audit ledger was generated from the fixed Axolotl-PM core snapshot used by this skill. The published skill keeps the resulting guidance in its routed references and source links. A future audit may publish a new machine-readable ledger under `audit-output/` when the release needs the full evidence bundle.
 
 Each ledger line contains:
 

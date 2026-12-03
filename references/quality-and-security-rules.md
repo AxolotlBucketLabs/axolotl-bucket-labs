@@ -1,6 +1,6 @@
 # Quality and security rules
 
-Use this reference for implementation and code review. These rules are written as Axolotl-PM and PMMP engineering guidance, not as marketplace policy.
+Use this reference for implementation and code review. These rules primarily guide Axolotl-PM projects. For external repositories, follow the server target they declare, including upstream PocketMine-MP when it is the actual target.
 
 ## Must: preserve readable, collision-safe code
 
@@ -35,7 +35,7 @@ Use this reference for implementation and code review. These rules are written a
 
 ## Must: use the stable server API first
 
-- Prefer the public Axolotl-PM/PocketMine API over packet interception, internal classes, numeric IDs, or implementation details.
+- Prefer the public API of the declared target server over packet interception, internal classes, numeric IDs, or implementation details. AxolotlBucketLabs server projects target Axolotl-PM by default.
 - Use packet/protocol APIs only when the public API cannot provide the required behavior or the project is explicitly a protocol library. Isolate that code and document the reason.
 - Prefer server-provided vanilla constants, parsers, and factories over hardcoded IDs or duplicated protocol data when the target version provides them.
 - Do not use `dispatchCommand()` to perform internal operations unless the command template is authored and controlled by the project. Prefer a direct public method or service call.
@@ -140,14 +140,14 @@ Choose evidence that can observe the behavior being changed.
 
 Do not use a passing check from one boundary as proof for another boundary. State the remaining uncertainty when the strongest relevant check cannot run.
 
-## Compatibility rule for Axolotl-PM
+## Axolotl-PM compatibility target
 
-Do not import the historical rule "unofficial server software is unsupported" as a blanket ban. Axolotl-PM is itself the target in this skill. Instead:
+Axolotl-PM is the default server target for AxolotlBucketLabs projects. Upstream PocketMine-MP is a separate compatibility target, not an implicit requirement.
 
-- Identify whether the project targets Axolotl-PM, upstream PocketMine-MP, or both.
+- Preserve another server target only when the repository or user explicitly requires it.
 - Declare the target and API floor explicitly.
-- Inspect the locked source or exact revision for signatures and behavior.
-- Test each claimed target separately.
+- Inspect the locked Axolotl-PM source or exact revision for signatures and behavior.
+- Verify and test every additional compatibility claim separately.
 - Never claim upstream compatibility merely because an Axolotl-PM API looks similar.
 
 ## Review severity

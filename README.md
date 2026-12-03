@@ -2,13 +2,13 @@
 
 [![CI](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/actions/workflows/validate.yml) [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Discord](https://img.shields.io/discord/1568295845374206052?label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/Pk4FrNvHnM)
 
-This repository is the shared source for AxolotlBucketLabs development guidance, community policy, project assignments, and GitHub ruleset exports. It contains one Codex skill with technical guidance for Axolotl-PM and PocketMine-MP work. Organization policy applies only to repositories owned by AxolotlBucketLabs.
+This repository is the shared source for AxolotlBucketLabs development guidance, community policy, project assignments, and GitHub ruleset exports. It contains one Codex skill centered on Axolotl-PM. Upstream PocketMine-MP is a reference for source comparison or explicitly supported compatibility. Organization policy applies only to repositories owned by AxolotlBucketLabs.
 
 ## Use the skill
 
 Install this repository as the `axolotl-bucket-labs` Codex skill. For manual installation, place the repository folder at `~/.codex/skills/axolotl-bucket-labs`.
 
-The skill covers plugins, virions, reusable PHP libraries, PocketMine-MP core changes, documentation, testing, packaging, and organization maintenance. It selects the relevant guidance based on the target repository and change.
+The skill covers Axolotl-PM plugins, virions, reusable PHP libraries, Axolotl-PM server core changes, documentation, testing, packaging, and organization maintenance. It selects the relevant guidance based on the target repository and change.
 
 ## Organization records
 

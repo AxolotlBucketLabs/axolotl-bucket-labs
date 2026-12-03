@@ -18,7 +18,7 @@ Before reporting a repository as published, inspect and set the following when t
 
 Do not invent a website, Discord invite, release, package registry, deployment target, or topic merely to fill a field. A repository URL with a `#readme` fragment is an acceptable temporary homepage when there is no separate documentation site. Replace it when a real project site becomes available.
 
-Keep topics useful rather than exhaustive. Prefer a small set such as `axolotl-pm`, `pocketmine-mp`, `pmmp`, `php`, `pmmp-plugin`, `virions`, and `codex-skill` over a tag dump or unrelated popularity terms.
+Keep topics useful rather than exhaustive. For AxolotlBucketLabs projects, prefer a small set such as `axolotl-pm`, `php`, `virions`, and `codex-skill` over a tag dump or unrelated popularity terms. Add `pocketmine-mp` or `pmmp` only when the repository targets or explicitly supports upstream PocketMine-MP.
 
 ## Home-page feature toggles
 

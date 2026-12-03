@@ -44,7 +44,7 @@ Use build both only for a project that intentionally supports both `plugin.yml` 
 
 ## Compatibility and fallback
 
-DevTools is an independent community project. Confirm its supported Axolotl-PM/PHP revision before relying on it for a release. If it is unavailable or incompatible, preserve the repository's existing verified build path, or use a target-appropriate fallback such as the project's pinned DevTools/VirionTools or pmmp-plugin-actions workflow.
+DevTools is an independent community project. Confirm its supported Axolotl-PM/PHP revision before relying on it for a release. If it is unavailable or incompatible, preserve the repository's existing verified build path. Adopt another build action only after confirming that it supports the exact Axolotl-PM API and PHP versions used by the project.
 
 Do not replace Axolotl-PM with upstream PocketMine-MP tooling merely because the command names look similar. State which server target was built and tested.
 

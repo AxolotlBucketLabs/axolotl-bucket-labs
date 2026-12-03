@@ -17,8 +17,9 @@ Use [`SKILL.md`](SKILL.md) as the entry point for AxolotlBucketLabs and Axolotl-
 ## Preserve scope
 
 - Apply organization permissions, identity, and roles only to repositories owned by AxolotlBucketLabs.
-- Keep the Axolotl-PM and PocketMine-MP technical guidance usable for relevant repositories outside the organization.
-- Treat PocketMine-MP core conventions as conditional guidance. Do not apply core-only patterns to ordinary plugins or libraries.
+- Treat Axolotl-PM as the default server target for AxolotlBucketLabs projects. Use upstream PocketMine-MP only for source comparison or explicitly requested compatibility.
+- Keep Axolotl-PM technical guidance usable for relevant repositories outside the organization. Use upstream PocketMine-MP guidance only for external projects that target it or for explicitly requested compatibility work.
+- Treat the Axolotl-PM server core checkout as separate from plugins. Apply core-only patterns only to its source and tooling.
 - Keep the JSON registries separate from live GitHub state. Verify live settings before reporting that a policy is active.
 - Do not change external repository settings, permissions, rulesets, releases, or archive state unless the user requests that action.
 
