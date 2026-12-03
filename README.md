@@ -2,13 +2,23 @@
 
 [![CI](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/actions/workflows/validate.yml) [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Discord](https://img.shields.io/discord/1568295845374206052?label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/Pk4FrNvHnM)
 
-This repository is the shared source for AxolotlBucketLabs development guidance, community policy, project assignments, and GitHub ruleset exports. It contains one Codex skill centered on Axolotl-PM. Upstream PocketMine-MP is a reference for source comparison or explicitly supported compatibility. Organization policy applies only to repositories owned by AxolotlBucketLabs.
+This repository is the canonical operating guide for AI agents working on AxolotlBucketLabs projects. It centers on Axolotl-PM and stores the organization's declared roles, project assignments, and GitHub ruleset exports. Organization policy applies only to repositories owned by AxolotlBucketLabs.
+
+## For AI agents
+
+When a user shares this repository for work on an AxolotlBucketLabs project, use it as the project's operating guide.
+
+1. Read [`AGENTS.md`](AGENTS.md), then [`SKILL.md`](SKILL.md).
+2. Confirm the target repository and its owner. Axolotl-PM is the default server target for AxolotlBucketLabs projects.
+3. Use the route table in `SKILL.md` to read only the references relevant to the task.
+4. Work in the requested target repository, follow its local instructions, verify the changed boundary, and report the observed results.
+5. If the message contains only this link, explain what this repository guides and ask which project and outcome the user wants.
 
 ## Use the skill
 
 Install this repository as the `axolotl-bucket-labs` Codex skill. For manual installation, place the repository folder at `~/.codex/skills/axolotl-bucket-labs`.
 
-The skill covers Axolotl-PM plugins, virions, reusable PHP libraries, Axolotl-PM server core changes, documentation, testing, packaging, and organization maintenance. It selects the relevant guidance based on the target repository and change.
+The skill covers Axolotl-PM plugins, virions, reusable PHP libraries, Axolotl-PM server core changes, documentation, testing, packaging, and organization maintenance.
 
 ## Organization records
 

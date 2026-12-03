@@ -25,21 +25,20 @@ For AxolotlBucketLabs-owned repositories, AI agents are regular collaborators an
 
 ## Route to relevant guidance
 
-Read only the references needed for the current task.
+Read only the references that match the task.
 
-- Read [project-discovery.md](references/project-discovery.md) before making assumptions about an unfamiliar repository or server version.
-- Read [project-model.md](references/project-model.md) when deciding whether a project is a library, virion, Composer package, plugin, or a combination.
-- Read [official-sources.md](references/official-sources.md) when verifying Axolotl-PM documentation, source, PHP support, API versions, or Bedrock protocol data.
-- Read [plugin-workflow.md](references/plugin-workflow.md) for plugin lifecycle, commands, events, configuration, resources, and permissions.
-- Read [virion-workflow.md](references/virion-workflow.md) for library APIs, `virion.yml`, shading, dependencies, and consumer integration.
-- Read [style-and-naming.md](references/style-and-naming.md) for PHP style and names in plugins and reusable libraries.
-- Read [axolotl-pm-core-style.md](references/axolotl-pm-core-style.md) only when changing Axolotl-PM core source or repository tooling.
-- Read [quality-and-security-rules.md](references/quality-and-security-rules.md) for runtime behavior, dependencies, data handling, security, testing, or performance work.
-- Read [devtools-workflow.md](references/devtools-workflow.md) when folder loading, shared virions, PHAR packaging, extraction, or DevTools-backed CI is involved.
-- Read [readme-release.md](references/readme-release.md), [repository-lifecycle.md](references/repository-lifecycle.md), [repository-publishing.md](references/repository-publishing.md), and [writing-style.md](references/writing-style.md) for the documentation, repository, and release surfaces touched by the task.
-- Read [public-release-review.md](references/public-release-review.md) only for a public submission or publication review.
-- Read [organization-policy.md](references/organization-policy.md) for organization roles, access, registry files, and ruleset policy.
-- Read [organization-audit.md](references/organization-audit.md) for an organization-wide repository audit.
+| Task | Read |
+| --- | --- |
+| Unfamiliar project, target, or integration mode | [project-discovery.md](references/project-discovery.md), plus [project-model.md](references/project-model.md) when the project role is unclear. |
+| Axolotl-PM API, PHP, or protocol evidence | [official-sources.md](references/official-sources.md). |
+| Plugin lifecycle, commands, events, configuration, or permissions | [plugin-workflow.md](references/plugin-workflow.md). |
+| Virion or reusable PHP library | [virion-workflow.md](references/virion-workflow.md), plus [style-and-naming.md](references/style-and-naming.md) for code style. |
+| Axolotl-PM core source or tooling | [axolotl-pm-core-style.md](references/axolotl-pm-core-style.md). Use this only for the server core. |
+| Runtime behavior, security, testing, performance, or compatibility | [quality-and-security-rules.md](references/quality-and-security-rules.md). |
+| DevTools, packaging, or build CI | [devtools-workflow.md](references/devtools-workflow.md). |
+| Documentation, releases, or repository metadata | [readme-release.md](references/readme-release.md), [writing-style.md](references/writing-style.md), [repository-lifecycle.md](references/repository-lifecycle.md), and [repository-publishing.md](references/repository-publishing.md). Read [public-release-review.md](references/public-release-review.md) only for a public submission. |
+| Organization roles, access, records, or rulesets | [organization-policy.md](references/organization-policy.md). |
+| Organization-wide repository audit | [organization-audit.md](references/organization-audit.md). |
 
 ## Keep this guidance discoverable
 
