@@ -53,7 +53,7 @@ These declarations record supported user-facing behavior. They do not list every
 
 ## Current project registry
 
-The organization currently has 27 active repositories in the registry.
+The organization currently has 28 active repositories in the registry.
 
 Project assignments may narrow the organization role defaults. The registry below records each project's declared access.
 
@@ -65,6 +65,7 @@ Project assignments may narrow the organization role defaults. The registry belo
 | [`await-generator`](https://github.com/AxolotlBucketLabs/await-generator) | Library | Composer, Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`axolotl-bucket-labs`](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs) | Organization platform | Codex skill | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`BedrockCatalog`](https://github.com/AxolotlBucketLabs/BedrockCatalog) | Tool | None | NhanAZ with `Admin` |
+| [`BedrockData`](https://github.com/AxolotlBucketLabs/BedrockData) | Tool | CLI | NhanAZ with `Admin` |
 | [`Commando`](https://github.com/AxolotlBucketLabs/Commando) | Library | Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`CustomAlerts`](https://github.com/AxolotlBucketLabs/CustomAlerts) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain`, pupggers with `Maintain` |
 | [`Customies`](https://github.com/AxolotlBucketLabs/Customies) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |

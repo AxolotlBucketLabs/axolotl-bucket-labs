@@ -160,6 +160,25 @@
       ]
     },
     {
+      "id": "bedrock-data",
+      "repository": "AxolotlBucketLabs/BedrockData",
+      "url": "https://github.com/AxolotlBucketLabs/BedrockData",
+      "roles": [
+        "tool"
+      ],
+      "integrationModes": [
+        "cli"
+      ],
+      "status": "active",
+      "assignments": [
+        {
+          "member": "NhanAZ",
+          "role": "lab-founder",
+          "repositoryPermission": "admin"
+        }
+      ]
+    },
+    {
       "id": "axolotl-bucket-labs",
       "repository": "AxolotlBucketLabs/axolotl-bucket-labs",
       "url": "https://github.com/AxolotlBucketLabs/axolotl-bucket-labs",
