@@ -2,6 +2,10 @@
 
 These instructions apply to the unified AxolotlBucketLabs skill and organization records.
 
+## Unified skill
+
+Use [`SKILL.md`](SKILL.md) as the entry point for AxolotlBucketLabs and Axolotl-PM guidance. Read the [writing style](references/writing-style.md) before changing human-facing prose. Follow the skill's [AI agent collaboration policy](SKILL.md#ai-agent-collaboration).
+
 ## Keep one project
 
 - Keep one root `SKILL.md` as the only skill entry point.

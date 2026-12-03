@@ -24,6 +24,8 @@ The versioned `main-baseline` exports are stored in `.github/rulesets/main-basel
 
 Use a pull request for changes to the skill, organization records, issue forms, or ruleset exports. Keep the change focused and include the evidence needed to review it.
 
+AI agents are welcome collaborators and may contribute through the same workflow as other contributors. See the [AI agent collaboration policy](SKILL.md#ai-agent-collaboration).
+
 ## License
 
 This repository is available under the [MIT License](LICENSE).

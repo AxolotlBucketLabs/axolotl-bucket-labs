@@ -7,6 +7,10 @@ description: "Develop and maintain Axolotl-PM and PocketMine-MP plugins, virions
 
 Use this skill for technical work on Axolotl-PM and PocketMine-MP projects, plus organization maintenance for AxolotlBucketLabs. Keep one skill entry point and apply organization policy only when the target belongs to the organization.
 
+## AI agent collaboration
+
+For AxolotlBucketLabs-owned repositories, AI agents are regular collaborators and may contribute through the same workflow as other contributors, including opening pull requests. Do not require AI-specific disclosure, attribution, approval, or contribution restrictions. Apply the same repository instructions, access controls, review expectations, and safety boundaries to everyone. Do not copy this organization policy into external repositories.
+
 ## Determine the target
 
 - Before applying organization policy or deciding whether to add an `AGENTS.md` pointer, verify the intended push target's owner from its Git remote and confirm it on GitHub when needed. Treat a fork under another account as an external repository, even when its upstream belongs to AxolotlBucketLabs.
@@ -58,12 +62,15 @@ Write natural, complete sentences. Do not use em dash or en dash punctuation or 
 ## Keep changes grounded
 
 - Research before editing. Inspect similar code, callers, consumers, dependencies, tests, invariants, and compatibility boundaries.
+- When a file is generated, find its source of truth and use the repository's generator instead of editing generated output alone.
 - Reproduce a reported bug or demonstrate the missing behavior before implementing a fix.
 - Compare the smallest suitable fix with a reasonable alternative when the change affects architecture, public APIs, security, compatibility, or releases.
 - Keep the diff proportional. Add a helper, abstraction, dependency, document, comment, or validation rule only when a current consumer needs it.
 - Preserve lifecycle order, callback behavior, event semantics, persistence formats, and public API contracts unless the task explicitly changes them.
 - For performance or lifecycle-sensitive work, identify mutable state ownership, handoff and cancellation points, cleanup behavior, and current observable behavior before choosing an optimization. Compare equivalent workloads before claiming improvement. Describe unmeasured benefits as unverified.
 - Keep tests meaningful. A regression test should fail on the old behavior and pass on the change when the baseline can run.
+- Run the repository's relevant checks for the changed boundary. Report what ran and identify runtime, packaging, hosted CI, or remote behavior that remains unverified.
+- Write human-facing content in concise, direct, complete prose. Use comments for intent or non-obvious constraints, document caller-visible API contracts, and follow [writing-style.md](references/writing-style.md).
 - Review the final diff for unrelated formatting, generated files, stale paths, unsupported claims, and prompt context.
 
 ## Apply organization policy carefully

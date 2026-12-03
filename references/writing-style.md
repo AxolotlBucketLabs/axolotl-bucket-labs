@@ -86,11 +86,9 @@ Before finishing a Markdown change, inspect the raw source and the rendered resu
 
 ## Pull request writing
 
-Read the target repository's pull request template and `CONTRIBUTING` guidance before drafting. Follow their required fields, testing instructions, and AI-use rules. Use repository changes and check results to fill in facts. Ask the user for any required information that cannot be verified.
+Read the target repository's pull request template and `CONTRIBUTING` guidance before drafting. Follow their required fields, validation instructions, and contribution workflow. Use repository changes and check results to fill in facts. Ask the user for any required information that cannot be verified.
 
 If the repository has no pull request template, follow `CONTRIBUTING` and keep the title and description as short as possible, usually a specific title and one or two sentences about the change and its purpose. Do not add headings, checklists, or a `Verification` section by habit. If `CONTRIBUTING` asks for test details, include one brief, relevant sentence. Omit routine details such as commit signing and generic diff checks.
-
-If repository guidance prohibits AI-written pull requests, do not create one with agent-written text. Tell the user which rule applies and ask them to review and edit any existing draft or write the required text themselves. Wait for their explicit approval before creating the pull request. If the guidance prohibits AI assistance more broadly, do not prepare or submit the contribution until the user chooses a compliant path.
 
 Do not use generated title or body text as final copy without reviewing it. In particular, review `gh pr create --fill` because commit messages may contain private task context or irrelevant details.
 
