@@ -61,17 +61,40 @@ Write natural, complete sentences. Do not use em dash or en dash punctuation or 
 
 ## Keep changes grounded
 
-- Research before editing. Inspect similar code, callers, consumers, dependencies, tests, invariants, and compatibility boundaries.
-- When a file is generated, find its source of truth and use the repository's generator instead of editing generated output alone.
-- Reproduce a reported bug or demonstrate the missing behavior before implementing a fix.
-- Compare the smallest suitable fix with a reasonable alternative when the change affects architecture, public APIs, security, compatibility, or releases.
-- Keep the diff proportional. Add a helper, abstraction, dependency, document, comment, or validation rule only when a current consumer needs it.
-- Preserve lifecycle order, callback behavior, event semantics, persistence formats, and public API contracts unless the task explicitly changes them.
-- For performance or lifecycle-sensitive work, identify mutable state ownership, handoff and cancellation points, cleanup behavior, and current observable behavior before choosing an optimization. Compare equivalent workloads before claiming improvement. Describe unmeasured benefits as unverified.
-- Keep tests meaningful. A regression test should fail on the old behavior and pass on the change when the baseline can run.
-- Run the repository's relevant checks for the changed boundary. Report what ran and identify runtime, packaging, hosted CI, or remote behavior that remains unverified.
-- Write human-facing content in concise, direct, complete prose. Use comments for intent or non-obvious constraints, document caller-visible API contracts, and follow [writing-style.md](references/writing-style.md).
-- Review the final diff for unrelated formatting, generated files, stale paths, unsupported claims, and prompt context.
+Use this workflow for substantive implementation, documentation, and repository work. More specific instructions in the target repository and relevant references take precedence.
+
+### Establish context
+
+- Read applicable `AGENTS.md` and `CLAUDE.md` files, the `README`, contributor guidance, and task-relevant references before editing.
+- Inspect the intended repository and branch, the working tree, and the documented build, test, lint, and generation commands. Preserve pre-existing user changes.
+- Identify the requested outcome, project role, supported targets, and affected boundary. Do not infer them from a folder name or a similar repository.
+
+### Trace source and contract
+
+- Follow the affected behavior through entry points, callers, consumers, tests, manifests, stored data, and relevant lifecycle or threading boundaries.
+- Verify an existing pattern fits the target code and version before reusing it. Check API compatibility, event order, persistence formats, error behavior, resource ownership, and cleanup where relevant.
+- Resolve API, version, protocol, and dependency questions from the target's lockfiles, manifests, exact source revision, and official documentation. Keep separate version contracts distinct and state uncertainty when evidence is incomplete.
+- For generated files, find the canonical input and generator. Change the source, run the documented generator, and inspect the generated diff instead of editing generated output alone.
+
+### Make the smallest safe change
+
+- Reproduce a reported bug or demonstrate the missing behavior when practical before implementing a fix.
+- Keep the diff focused on the requested outcome. Preserve unrelated work and existing public behavior, data formats, and compatibility unless the task calls for changing them.
+- Add an abstraction, dependency, document, comment, or validation rule only when a real consumer or project contract needs it.
+- Validate data at actual trust boundaries. Avoid hypothetical guards, broad exception handling, or fallback behavior that hides a broken invariant.
+- For performance or lifecycle-sensitive work, identify state ownership, handoffs, cancellation, cleanup, and current observable behavior. Compare equivalent workloads before claiming an improvement.
+
+### Verify the changed boundary
+
+- Choose checks from the target repository's documented workflow and the boundary the change affects. A source test does not establish that a package, runtime integration, hosted workflow, or live GitHub setting works.
+- When a regression test is required and the baseline can run, show that it fails before the fix and passes afterward. Prefer assertions about observable behavior and do not weaken existing tests to force a pass.
+- Report the checks that actually ran, their results, and any relevant behavior that remains unverified.
+
+### Write and review the handoff
+
+- Write human-facing content in natural, direct, concise, complete prose. Keep comments focused on intent or non-obvious constraints, document caller-visible API contracts, and follow [writing-style.md](references/writing-style.md).
+- Follow repository conventions for commits, pull requests, and releases. Use evidence from the diff and checks, and leave private prompt context out of project records.
+- Review the final diff for unrelated edits, stale links, generated-file drift, exposed secrets, and unsupported claims.
 
 ## Apply organization policy carefully
 

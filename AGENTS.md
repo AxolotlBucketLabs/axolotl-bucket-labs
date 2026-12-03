@@ -24,12 +24,14 @@ Use [`SKILL.md`](SKILL.md) as the entry point for AxolotlBucketLabs and Axolotl-
 
 ## Prose and Markdown
 
+- Write natural, active, direct prose. Use complete sentences, keep one main idea per sentence or bullet, and remove filler.
 - Write standalone bullets as complete sentences that begin with an uppercase letter and end with a period.
 - Avoid semicolons in ordinary prose.
 - Do not use em dash or en dash characters as sentence punctuation. Use an ASCII hyphen only when a dash is needed.
 - Use straight double quotes in authored prose.
 - Use inline code for technical literals and fenced blocks for multiline code, commands, configuration, JSON, or logs.
 - Keep comments focused on intent, invariants, compatibility, security, or a non-obvious reason.
+- Support claims about checks, releases, and remote changes with observed results. State meaningful verification limits.
 - Do not add dates that only record when an agent edited a file.
 
 ## Validation

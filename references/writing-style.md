@@ -2,6 +2,15 @@
 
 Read this reference when writing README files, changelogs, release notes, comments, issues, pull request text, or explanations that people will read.
 
+## Core voice and structure
+
+- Write as a natural, respectful, modest maintainer. Prefer active voice, concrete wording, and complete sentences.
+- Keep one main idea per sentence or bullet. Remove filler, inflated adjectives, repeated conclusions, and generic introductions.
+- State what the project does, what it requires, and what was actually checked. Keep headings and bullets parallel.
+- Use comments to explain intent, invariants, compatibility, security, or other non-obvious constraints. Document caller-visible public API contracts and failure behavior.
+- Make claims from evidence. Distinguish verified results from behavior that remains untested or unknown.
+- Keep routine reviews short. Add detail when the task is an audit, security review, release review, or incident investigation.
+
 ## Punctuation
 
 For normal English or Vietnamese project prose:
@@ -70,19 +79,14 @@ When Markdown contains another Markdown document or a nested code block, use a l
 
 Before finishing a Markdown change, inspect the raw source and the rendered result when a preview or parser is available. Check that fences are paired, inline code is closed, language tags are accurate, links are readable, tables have valid separators, and `<details>` blocks have matching tags. Correct content does not prove that its Markdown boundaries are correct.
 
-## Voice and structure
+## Reporting and review prose
 
-- Prefer active voice and concrete statements.
-- Remove filler, inflated adjectives, repeated conclusions, and generic introductions.
-- State what the project does, what it requires, and what was tested.
 - Use a short sentence instead of joining several independent thoughts with punctuation.
-- Keep headings and bullets parallel. Use one idea per bullet when possible.
 - Use Humanizer for a final prose pass when it is available, but preserve technical facts, links, code, metadata, and frontmatter.
-- Write as a natural, respectful, modest maintainer. Avoid corporate, recruitment, sales, and template-like AI language.
+- Avoid corporate, recruitment, sales, and template-like language.
 - Prefer a complete sentence over a label fragment. Do not write `Status: explanation` when a direct sentence is possible.
-- Make claims from evidence. Do not say that something was fixed, tested, pushed, released, or verified unless that action actually happened.
+- Do not say that something was fixed, tested, pushed, released, or verified unless that action actually happened.
 - When reporting an achievement, include the relevant evidence and context instead of self-praise.
-- Keep routine reviews short. Add detail when the task is an audit, security review, release review, or incident investigation.
 
 ## Pull request writing
 
