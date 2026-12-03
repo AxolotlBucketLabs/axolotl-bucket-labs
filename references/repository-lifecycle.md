@@ -152,9 +152,9 @@ Do not change copyright years, generated headers, or historical dates unless the
 
 ## Issue and pull request creation
 
-Treat creating an issue or pull request as a public GitHub change. Do not infer permission to create one from a request to investigate, fix, audit, prepare, or release. Complete the requested local work and checks first. Then show the target repository, exact title, final body, and, for a pull request, the head and base branches. Wait for the user's explicit confirmation before creating it.
+Treat creating an issue or pull request as a public GitHub change. Do not infer permission to create one from a request to investigate, fix, audit, prepare, or release. Complete the requested local work and checks first. If the user has not explicitly authorized creation, show the target repository, exact title, final body, and, for a pull request, the head and base branches, then ask for confirmation. If the user already authorized creation, do not ask them to authorize it again. Show the prepared draft before publishing, and ask again only if the target or material content changes or exceeds that authorization.
 
-For a batch, prepare the complete set before asking. Show every target repository, issue or pull request title, final text, and relevant branch. Do not create any item until the user confirms the full set. One confirmation can authorize the unchanged batch. If a target or draft changes after confirmation, ask again for the affected item.
+For a batch, prepare the complete set before any approval that is needed. Show every target repository, issue or pull request title, final text, and relevant branch. One authorization can cover the unchanged batch. If the user has not authorized the complete batch, wait for confirmation before creating any item. If a target or draft changes materially or exceeds the authorization, ask again only for the affected item.
 
 ## Workflow freshness and action pins
 

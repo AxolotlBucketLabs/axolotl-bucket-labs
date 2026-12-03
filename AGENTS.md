@@ -33,5 +33,5 @@ These instructions apply to the unified AxolotlBucketLabs skill and organization
 - Run `python scripts/validate_project.py` after changing project content.
 - Run `python -m unittest discover --start-directory tests --pattern "test_*.py"` after changing validator behavior or its tests.
 - Run the official Codex skill validator before publishing a revision.
-- Review the final diff, internal links, JSON registry, ruleset exports, issue forms, and required status check together.
+- Review the final diff and relevant internal links. Check JSON registries, ruleset exports, issue forms, and required status checks when the change touches them or may affect them.
 - Verify the remote repository, branch, metadata, team access, live ruleset, and hosted validation workflow separately after publishing.

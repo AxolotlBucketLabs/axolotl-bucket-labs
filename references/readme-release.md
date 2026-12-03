@@ -51,7 +51,7 @@ Keep the README easy to scan on GitHub. Apply the detailed prose and Markdown ru
 - For a repository with GitHub Actions, add a CI badge linking to the workflow. For a repository that publishes GitHub Releases, add a release badge linking to the latest release.
 - Use a license badge for the repository's actual license. Add a Discord badge only when the project has a real invite URL and server ID. Never leave a placeholder or invent a community link.
 - Prefer two badge rows when needed: CI/release/license/community first, then platform, PHP, API, locale, or package metadata.
-- Use MIT as the default license for new original plugin or library code when the user has not selected another license. Do not relicense copied or bundled third-party code. Preserve its original license and attribution.
+- When no license has been selected, offer MIT as a common option for new original plugin or library code. Do not add a license file or declare a license in metadata until the user chooses one or explicitly delegates that choice. Do not relicense copied or bundled third-party code. Preserve its original license and attribution.
 - A badge must describe a verifiable state or destination. Do not add download, release, coverage, or community badges that have no corresponding artifact or service.
 
 ## Compatibility claims
