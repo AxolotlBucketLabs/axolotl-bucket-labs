@@ -46,18 +46,18 @@ Read only the references that match the task.
 - Before creating or changing a root `AGENTS.md`, verify the owner of the intended push target as described in [Determine the target](#determine-the-target).
 - If the target repository is owned by AxolotlBucketLabs, make sure its root `AGENTS.md` points to this skill and its writing style reference. Add a concise section if the file exists without the pointer, or create a short root file when it is missing.
 - If the target is outside AxolotlBucketLabs, do not add an `AGENTS.md` or this skill pointer for a one-off contribution, code update, fork, or access request. For a project the user created, adopted, or actively maintains, follow their standing workspace instructions about adding a technical skill pointer. Keep that pointer limited to Axolotl-PM or PocketMine-MP guidance and writing style. Do not copy organization roles, permissions, branding, Discord links, or repository policy.
-- Link the current unified skill and its writing style reference. Tell future agents to read the style reference before writing human-facing prose, and repeat the core prose rules in `AGENTS.md` so they remain visible even if the reference is unavailable. Update stale links to the archived `axolotl-pm-skill` repository instead of keeping both links.
+- Link the current unified skill and writing-style reference. Tell future agents to read the style reference before writing human-facing prose. Keep any prose summary in `AGENTS.md` concise, and leave detailed punctuation and Markdown rules in the linked reference. Update stale links to the archived `axolotl-pm-skill` repository instead of keeping both links.
 - Do not change upstream contributor instructions solely to add this pointer for a one-off external contribution. Do not create `AGENTS.md` during read-only reviews or unrelated, trivial edits.
 - Skip this bootstrap when editing the unified skill repository itself. Its root instructions already govern skill maintenance.
 
 Use this short section when adding the guidance:
 
 ```markdown
-## Axolotl-PM agent guidance
+## AxolotlBucketLabs agent guidance
 
-Use the [AxolotlBucketLabs skill](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/blob/main/SKILL.md) for Axolotl-PM plugin, virion, PHP library, and server core work. Read its [writing style](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/blob/main/references/writing-style.md) before writing human-facing prose.
+Use the [AxolotlBucketLabs skill](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/blob/main/SKILL.md) for Axolotl-PM development and AxolotlBucketLabs repository maintenance. Read its [writing style](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs/blob/main/references/writing-style.md) before editing human-facing prose.
 
-Write natural, complete sentences. Do not use em dash or en dash punctuation or semicolons in prose. Avoid unnecessary `Label: content` phrasing. Use Markdown inline code for technical names and paths.
+Keep prose direct and concise. Explain non-obvious intent in comments and document public API behavior for callers.
 ```
 
 ## Keep changes grounded
