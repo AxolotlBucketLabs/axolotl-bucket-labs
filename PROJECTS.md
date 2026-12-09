@@ -53,41 +53,48 @@ These declarations record supported user-facing behavior. They do not list every
 
 ## Current project registry
 
-The organization currently has 29 active repositories in the registry.
+The organization registry contains 36 repositories in total, with 31 active and 5 archived.
 
 Project assignments may narrow the organization role defaults. The registry below records each project's declared access.
 
-| Project | Roles | Integration modes | Declared managers |
-| --- | --- | --- | --- |
-| [`.github`](https://github.com/AxolotlBucketLabs/.github) | Organization config | None | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`action-shellcheck`](https://github.com/AxolotlBucketLabs/action-shellcheck) | Tool | GitHub Action | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`arithmexp`](https://github.com/AxolotlBucketLabs/arithmexp) | Library | Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`await-generator`](https://github.com/AxolotlBucketLabs/await-generator) | Library | Composer, Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`axolotl-bucket-labs`](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs) | Organization platform | Codex skill | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`BedrockCatalog`](https://github.com/AxolotlBucketLabs/BedrockCatalog) | Tool | None | NhanAZ with `Admin` |
-| [`BedrockData`](https://github.com/AxolotlBucketLabs/BedrockData) | Tool | CLI | NhanAZ with `Admin` |
-| [`Commando`](https://github.com/AxolotlBucketLabs/Commando) | Library | Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`CustomAlerts`](https://github.com/AxolotlBucketLabs/CustomAlerts) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain`, pupggers with `Maintain` |
-| [`Customies`](https://github.com/AxolotlBucketLabs/Customies) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`DevTools`](https://github.com/AxolotlBucketLabs/DevTools) | Tool, Plugin | Plugin, CLI, GitHub Action, Reusable workflow | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`EconomyProviderAPI`](https://github.com/AxolotlBucketLabs/EconomyProviderAPI) | Library, Plugin | Virion, Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`FormAPI`](https://github.com/AxolotlBucketLabs/FormAPI) | Library, Plugin | Composer, Virion, Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`FormImagesFix`](https://github.com/AxolotlBucketLabs/FormImagesFix) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`GHRP`](https://github.com/AxolotlBucketLabs/GHRP) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`libpmform`](https://github.com/AxolotlBucketLabs/libpmform) | Library | Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`MultiWorld`](https://github.com/AxolotlBucketLabs/MultiWorld) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`NPC`](https://github.com/AxolotlBucketLabs/NPC) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`PersonaSkin`](https://github.com/AxolotlBucketLabs/PersonaSkin) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`pmforms`](https://github.com/AxolotlBucketLabs/pmforms) | Library | Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`PureChat`](https://github.com/AxolotlBucketLabs/PureChat) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`PurePerms`](https://github.com/AxolotlBucketLabs/PurePerms) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`ResourcePackManager`](https://github.com/AxolotlBucketLabs/ResourcePackManager) | Library | Composer, Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`ScoreHud`](https://github.com/AxolotlBucketLabs/ScoreHud) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`SimpleEconomy`](https://github.com/AxolotlBucketLabs/SimpleEconomy) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`SimplePacketHandler`](https://github.com/AxolotlBucketLabs/SimplePacketHandler) | Library | Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`SimpleSQL`](https://github.com/AxolotlBucketLabs/SimpleSQL) | Library | Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`UI-API`](https://github.com/AxolotlBucketLabs/UI-API) | Library | Composer, Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
-| [`VanillaGenerator`](https://github.com/AxolotlBucketLabs/VanillaGenerator) | Library, Plugin | Composer, Virion, Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| Project | Roles | Integration modes | Status | Declared managers |
+| --- | --- | --- | --- | --- |
+| [`.github`](https://github.com/AxolotlBucketLabs/.github) | Organization config | None | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`action-shellcheck`](https://github.com/AxolotlBucketLabs/action-shellcheck) | Tool | GitHub Action | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`arithmexp`](https://github.com/AxolotlBucketLabs/arithmexp) | Library | Virion | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`await-generator`](https://github.com/AxolotlBucketLabs/await-generator) | Library | Composer, Virion | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`axolotl-bucket-labs`](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs) | Organization platform | Codex skill | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`axolotl-bucket-labs-skill`](https://github.com/AxolotlBucketLabs/axolotl-bucket-labs-skill) | Organization platform | Codex skill | Archived | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`axolotl-pm-skill`](https://github.com/AxolotlBucketLabs/axolotl-pm-skill) | Tool | Codex skill | Archived | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`BedrockCatalog`](https://github.com/AxolotlBucketLabs/BedrockCatalog) | Tool | None | Active | NhanAZ with `Admin` |
+| [`BedrockData`](https://github.com/AxolotlBucketLabs/BedrockData) | Tool | CLI | Active | NhanAZ with `Admin` |
+| [`Commando`](https://github.com/AxolotlBucketLabs/Commando) | Library | Virion | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`community`](https://github.com/AxolotlBucketLabs/community) | Organization platform | None | Archived | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`CustomAlerts`](https://github.com/AxolotlBucketLabs/CustomAlerts) | Plugin | Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain`, pupggers with `Maintain` |
+| [`Customies`](https://github.com/AxolotlBucketLabs/Customies) | Plugin | Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`DevTools`](https://github.com/AxolotlBucketLabs/DevTools) | Tool, Plugin | Plugin, CLI, GitHub Action, Reusable workflow | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`EconomyProviderAPI`](https://github.com/AxolotlBucketLabs/EconomyProviderAPI) | Library, Plugin | Virion, Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`FormAPI`](https://github.com/AxolotlBucketLabs/FormAPI) | Library, Plugin | Composer, Virion, Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`FormImagesFix`](https://github.com/AxolotlBucketLabs/FormImagesFix) | Plugin | Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`GHRP`](https://github.com/AxolotlBucketLabs/GHRP) | Plugin | Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`GHRP-SamplePacks`](https://github.com/AxolotlBucketLabs/GHRP-SamplePacks) | Tool | None | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`libasynql`](https://github.com/AxolotlBucketLabs/libasynql) | Library | Composer, Virion, CLI | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`libpmform`](https://github.com/AxolotlBucketLabs/libpmform) | Library | Virion | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`MultiWorld`](https://github.com/AxolotlBucketLabs/MultiWorld) | Plugin | Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`NPC`](https://github.com/AxolotlBucketLabs/NPC) | Plugin | Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`PersonaSkin`](https://github.com/AxolotlBucketLabs/PersonaSkin) | Plugin | Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`pmforms`](https://github.com/AxolotlBucketLabs/pmforms) | Library | Virion | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`pocketmine-mp-code-style`](https://github.com/AxolotlBucketLabs/pocketmine-mp-code-style) | Tool | Codex skill | Archived | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`PureChat`](https://github.com/AxolotlBucketLabs/PureChat) | Plugin | Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`PurePerms`](https://github.com/AxolotlBucketLabs/PurePerms) | Plugin | Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`ResourcePackManager`](https://github.com/AxolotlBucketLabs/ResourcePackManager) | Library | Composer, Virion | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`rulesets`](https://github.com/AxolotlBucketLabs/rulesets) | Organization config | None | Archived | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`ScoreHud`](https://github.com/AxolotlBucketLabs/ScoreHud) | Plugin | Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`SimpleEconomy`](https://github.com/AxolotlBucketLabs/SimpleEconomy) | Plugin | Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`SimplePacketHandler`](https://github.com/AxolotlBucketLabs/SimplePacketHandler) | Library | Virion | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`SimpleSQL`](https://github.com/AxolotlBucketLabs/SimpleSQL) | Library | Virion | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`UI-API`](https://github.com/AxolotlBucketLabs/UI-API) | Library | Composer, Virion | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`VanillaGenerator`](https://github.com/AxolotlBucketLabs/VanillaGenerator) | Library, Plugin | Composer, Virion, Plugin | Active | NhanAZ with `Admin`, jeantkg with `Maintain` |
 
 ## Updating project assignments
 

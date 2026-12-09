@@ -748,6 +748,170 @@
           "repositoryPermission": "maintain"
         }
       ]
+    },
+    {
+      "id": "axolotl-pm-skill",
+      "repository": "AxolotlBucketLabs/axolotl-pm-skill",
+      "url": "https://github.com/AxolotlBucketLabs/axolotl-pm-skill",
+      "roles": [
+        "tool"
+      ],
+      "integrationModes": [
+        "codex-skill"
+      ],
+      "status": "archived",
+      "assignments": [
+        {
+          "member": "NhanAZ",
+          "role": "lab-founder",
+          "repositoryPermission": "admin"
+        },
+        {
+          "member": "jeantkg",
+          "role": "lab-associate",
+          "repositoryPermission": "maintain"
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "repository": "AxolotlBucketLabs/community",
+      "url": "https://github.com/AxolotlBucketLabs/community",
+      "roles": [
+        "organization-platform"
+      ],
+      "integrationModes": [],
+      "status": "archived",
+      "assignments": [
+        {
+          "member": "NhanAZ",
+          "role": "lab-founder",
+          "repositoryPermission": "admin"
+        },
+        {
+          "member": "jeantkg",
+          "role": "lab-associate",
+          "repositoryPermission": "maintain"
+        }
+      ]
+    },
+    {
+      "id": "rulesets",
+      "repository": "AxolotlBucketLabs/rulesets",
+      "url": "https://github.com/AxolotlBucketLabs/rulesets",
+      "roles": [
+        "organization-config"
+      ],
+      "integrationModes": [],
+      "status": "archived",
+      "assignments": [
+        {
+          "member": "NhanAZ",
+          "role": "lab-founder",
+          "repositoryPermission": "admin"
+        },
+        {
+          "member": "jeantkg",
+          "role": "lab-associate",
+          "repositoryPermission": "maintain"
+        }
+      ]
+    },
+    {
+      "id": "axolotl-bucket-labs-skill",
+      "repository": "AxolotlBucketLabs/axolotl-bucket-labs-skill",
+      "url": "https://github.com/AxolotlBucketLabs/axolotl-bucket-labs-skill",
+      "roles": [
+        "organization-platform"
+      ],
+      "integrationModes": [
+        "codex-skill"
+      ],
+      "status": "archived",
+      "assignments": [
+        {
+          "member": "NhanAZ",
+          "role": "lab-founder",
+          "repositoryPermission": "admin"
+        },
+        {
+          "member": "jeantkg",
+          "role": "lab-associate",
+          "repositoryPermission": "maintain"
+        }
+      ]
+    },
+    {
+      "id": "pocketmine-mp-code-style",
+      "repository": "AxolotlBucketLabs/pocketmine-mp-code-style",
+      "url": "https://github.com/AxolotlBucketLabs/pocketmine-mp-code-style",
+      "roles": [
+        "tool"
+      ],
+      "integrationModes": [
+        "codex-skill"
+      ],
+      "status": "archived",
+      "assignments": [
+        {
+          "member": "NhanAZ",
+          "role": "lab-founder",
+          "repositoryPermission": "admin"
+        },
+        {
+          "member": "jeantkg",
+          "role": "lab-associate",
+          "repositoryPermission": "maintain"
+        }
+      ]
+    },
+    {
+      "id": "ghrp-samplepacks",
+      "repository": "AxolotlBucketLabs/GHRP-SamplePacks",
+      "url": "https://github.com/AxolotlBucketLabs/GHRP-SamplePacks",
+      "roles": [
+        "tool"
+      ],
+      "integrationModes": [],
+      "status": "active",
+      "assignments": [
+        {
+          "member": "NhanAZ",
+          "role": "lab-founder",
+          "repositoryPermission": "admin"
+        },
+        {
+          "member": "jeantkg",
+          "role": "lab-associate",
+          "repositoryPermission": "maintain"
+        }
+      ]
+    },
+    {
+      "id": "libasynql",
+      "repository": "AxolotlBucketLabs/libasynql",
+      "url": "https://github.com/AxolotlBucketLabs/libasynql",
+      "roles": [
+        "library"
+      ],
+      "integrationModes": [
+        "composer",
+        "virion",
+        "cli"
+      ],
+      "status": "active",
+      "assignments": [
+        {
+          "member": "NhanAZ",
+          "role": "lab-founder",
+          "repositoryPermission": "admin"
+        },
+        {
+          "member": "jeantkg",
+          "role": "lab-associate",
+          "repositoryPermission": "maintain"
+        }
+      ]
     }
   ]
 }

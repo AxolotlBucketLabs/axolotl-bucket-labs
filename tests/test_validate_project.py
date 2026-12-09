@@ -190,7 +190,7 @@ class ProjectDataTests(unittest.TestCase):
             encoding="utf-8",
         )
         (root / "PROJECTS.md").write_text(
-            "The organization currently has 1 active repositories in the registry.\n",
+            "The organization registry contains 1 repositories in total, with 1 active and 0 archived.\n",
             encoding="utf-8",
         )
 
@@ -209,6 +209,54 @@ class ProjectDataTests(unittest.TestCase):
             self.write_registries(root, role="missing-role")
 
             with self.assertRaisesRegex(SystemExit, "unknown role"):
+                VALIDATOR.validate_registries(root)
+
+    def test_archived_projects_are_excluded_from_active_rulesets(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.write_registries(root)
+            projects_file = root / "projects.json"
+            projects = json.loads(projects_file.read_text(encoding="utf-8"))
+            projects["projects"].append(
+                {
+                    "id": "archived-project",
+                    "repository": "AxolotlBucketLabs/archived-project",
+                    "status": "archived",
+                    "assignments": [],
+                }
+            )
+            projects_file.write_text(json.dumps(projects), encoding="utf-8")
+            (root / "PROJECTS.md").write_text(
+                "The organization registry contains 2 repositories in total, with 1 active and 1 archived.\n",
+                encoding="utf-8",
+            )
+
+            repositories = VALIDATOR.validate_registries(root)
+
+            self.assertEqual(repositories, {"axolotl-bucket-labs"})
+
+    def test_repository_counts_must_match_project_statuses(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.write_registries(root)
+            (root / "PROJECTS.md").write_text(
+                "The organization registry contains 2 repositories in total, with 1 active and 1 archived.\n",
+                encoding="utf-8",
+            )
+
+            with self.assertRaisesRegex(SystemExit, "repository counts do not match"):
+                VALIDATOR.validate_registries(root)
+
+    def test_unsupported_project_status_is_rejected(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.write_registries(root)
+            projects_file = root / "projects.json"
+            projects = json.loads(projects_file.read_text(encoding="utf-8"))
+            projects["projects"][0]["status"] = "deleted"
+            projects_file.write_text(json.dumps(projects), encoding="utf-8")
+
+            with self.assertRaisesRegex(SystemExit, "unsupported project status"):
                 VALIDATOR.validate_registries(root)
 
     def test_ruleset_must_match_registry_and_status_check(self) -> None:

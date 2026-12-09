@@ -12,6 +12,10 @@ from urllib.parse import unquote, urlsplit
 
 EXPECTED_NAME = "axolotl-bucket-labs"
 EXPECTED_STATUS_CHECK = "Validate AxolotlBucketLabs project"
+PROJECT_COUNT_RE = re.compile(
+    r"(?m)^The organization registry contains (\d+) repositories in total, "
+    r"with (\d+) active and (\d+) archived\.$"
+)
 PLACEHOLDER_RE = re.compile(r"\b(?:TODO|FIXME|REPLACE_ME|YOUR_[A-Z_]+)\b")
 LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 ACTION_USE_RE = re.compile(
@@ -181,6 +185,9 @@ def validate_registries(project_dir: Path) -> set[str]:
     }
     project_ids: set[str] = set()
     repository_names: set[str] = set()
+    active_repository_names: set[str] = set()
+    active_count = 0
+    archived_count = 0
 
     for member in members.get("members", []):
         if not isinstance(member, dict):
@@ -204,17 +211,30 @@ def validate_registries(project_dir: Path) -> set[str]:
         project_ids.add(project_id)
         repository_names.add(repository_name.casefold())
 
+        status = project.get("status")
+        if status not in ("active", "archived"):
+            fail(f"{repository} has an unsupported project status: {status}")
+        if status == "active":
+            active_count += 1
+            active_repository_names.add(repository_name.casefold())
+        else:
+            archived_count += 1
+
         for assignment in project.get("assignments", []):
             if assignment.get("member") not in member_names:
                 fail(f"{repository} refers to an unknown member: {assignment.get('member')}")
             if assignment.get("role") not in role_ids:
                 fail(f"{repository} refers to an unknown role: {assignment.get('role')}")
 
-    active_count = sum(project.get("status") == "active" for project in projects.get("projects", []))
     projects_md = (project_dir / "PROJECTS.md").read_text(encoding="utf-8")
-    if f"currently has {active_count} active repositories" not in projects_md:
-        fail("PROJECTS.md active repository count does not match projects.json")
-    return repository_names
+    count_match = PROJECT_COUNT_RE.search(projects_md)
+    if count_match is None:
+        fail("PROJECTS.md must state total, active, and archived repository counts")
+    expected_counts = (len(repository_names), active_count, archived_count)
+    reported_counts = tuple(int(value) for value in count_match.groups())
+    if reported_counts != expected_counts:
+        fail("PROJECTS.md repository counts do not match projects.json")
+    return active_repository_names
 
 
 def validate_rulesets(project_dir: Path, repository_names: set[str]) -> None:
