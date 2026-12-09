@@ -53,7 +53,7 @@ These declarations record supported user-facing behavior. They do not list every
 
 ## Current project registry
 
-The organization currently has 28 active repositories in the registry.
+The organization currently has 29 active repositories in the registry.
 
 Project assignments may narrow the organization role defaults. The registry below records each project's declared access.
 
@@ -73,6 +73,7 @@ Project assignments may narrow the organization role defaults. The registry belo
 | [`EconomyProviderAPI`](https://github.com/AxolotlBucketLabs/EconomyProviderAPI) | Library, Plugin | Virion, Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`FormAPI`](https://github.com/AxolotlBucketLabs/FormAPI) | Library, Plugin | Composer, Virion, Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`FormImagesFix`](https://github.com/AxolotlBucketLabs/FormImagesFix) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
+| [`GHRP`](https://github.com/AxolotlBucketLabs/GHRP) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`libpmform`](https://github.com/AxolotlBucketLabs/libpmform) | Library | Virion | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`MultiWorld`](https://github.com/AxolotlBucketLabs/MultiWorld) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |
 | [`NPC`](https://github.com/AxolotlBucketLabs/NPC) | Plugin | Plugin | NhanAZ with `Admin`, jeantkg with `Maintain` |

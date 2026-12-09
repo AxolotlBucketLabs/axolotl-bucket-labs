@@ -361,6 +361,30 @@
       ]
     },
     {
+      "id": "ghrp",
+      "repository": "AxolotlBucketLabs/GHRP",
+      "url": "https://github.com/AxolotlBucketLabs/GHRP",
+      "roles": [
+        "plugin"
+      ],
+      "integrationModes": [
+        "plugin"
+      ],
+      "status": "active",
+      "assignments": [
+        {
+          "member": "NhanAZ",
+          "role": "lab-founder",
+          "repositoryPermission": "admin"
+        },
+        {
+          "member": "jeantkg",
+          "role": "lab-associate",
+          "repositoryPermission": "maintain"
+        }
+      ]
+    },
+    {
       "id": "libpmform",
       "repository": "AxolotlBucketLabs/libpmform",
       "url": "https://github.com/AxolotlBucketLabs/libpmform",
