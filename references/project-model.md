@@ -30,6 +30,44 @@ When reviewing presentation or releases, identify the maintained delivery path f
 
 Use the primary reader and the actual output to shape the README and release notes. Projects with multiple roles or outputs can share an identity and house voice while keeping distinct installation, compatibility, versioning, and migration instructions for each consumer path. See [readme-release.md](readme-release.md) and [repository-lifecycle.md](repository-lifecycle.md) for those presentation rules.
 
+## Manifest provenance and authorship
+
+Every AxolotlBucketLabs `plugin.yml` and `virion.yml` must declare both top-level keys, with `author` immediately above `authors`. The [Axolotl-PM plugin manifest reference](https://axolotl-pm.org/docs/developers/plugin-docs/plugin-manifest) lists these fields as optional plugin metadata. AxolotlBucketLabs requires both fields in plugin and virion manifests.
+
+### Verify project provenance first
+
+Repository ownership and project origin are separate facts. The roles in `projects.json` describe project function, not provenance. Do not treat every repository owned by AxolotlBucketLabs as an original organization project.
+
+- Classify a repository as an upstream fork when live GitHub metadata identifies it as a fork and names its parent repository. Confirm the remote and upstream when needed.
+- If GitHub no longer records a fork relationship, use repository history and source records to verify the original project and its upstream. Do not label a repository as an original organization project just because the fork flag is absent.
+- Treat a repository as an original AxolotlBucketLabs project only when its history or reliable project records show that the organization originated it. If provenance is unclear, verify it before changing attribution.
+- Record the verified classification and its evidence in audit or change notes before editing manifests. Do not infer provenance from the current repository owner, package name, or author fields alone.
+
+### Apply the author fields
+
+- Use `author` for the verified primary author of the original project. Preserve the original primary author in a fork. Do not replace that attribution with `AxolotlBucketLabs`.
+- Use `authors` for additional credited contributors. For an organization-maintained fork, put `AxolotlBucketLabs` first, then retain the other credited contributors in their established order.
+- For an original project created by AxolotlBucketLabs, use `author: AxolotlBucketLabs` when the organization is the primary author. Put additional contributors in `authors`.
+- Keep both fields when there are no additional contributors. Use an empty list such as `authors: []` instead of duplicating the primary author.
+- Confirm names from the source manifest, project history, or reliable project documentation. Do not invent or silently remove attribution.
+- Apply the same rules to every manifest in a repository, including example plugins and separate plugin or virion outputs.
+
+Place the fields together in this order. Keep the value types accepted by the target manifest loader. The Axolotl-PM manifest reference documents `author` as a string and `authors` as a list. The current Axolotl-PM plugin loader also accepts a list in `author`. Preserve a verified existing form rather than rewriting attribution for style alone.
+
+The following examples use role labels instead of real account names:
+
+```yaml
+# Verified upstream fork
+author: ["OriginalPrimaryAuthor"]
+authors: ["AxolotlBucketLabs", "OtherCreditedContributor"]
+```
+
+```yaml
+# Original AxolotlBucketLabs project with no additional authors
+author: AxolotlBucketLabs
+authors: []
+```
+
 ## Choosing a combination
 
 - A PocketMine-family library commonly pairs Composer metadata and autoloading with a virion manifest. Composer describes PHP package identity, dependencies, and autoloading. The virion manifest describes the server-specific package identity and compatibility contract. They serve different consumers and should agree on namespace, source layout, version, and dependencies.

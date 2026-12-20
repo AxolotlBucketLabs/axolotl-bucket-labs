@@ -23,6 +23,8 @@ Do not force a migration when the repository already has a tested and pinned bui
 4. Use devtools.yml only when the project needs DevTools build or virion declarations. Do not add it to a plugin that only needs ordinary folder loading.
 5. Before deployment, run the project's documented doctor/build path, inspect the generated PHAR, and test the artifact on a clean server.
 
+Every generated or checked `plugin.yml` and `virion.yml`, including DevTools skeletons and examples, must follow the shared [manifest provenance and authorship rules](project-model.md#manifest-provenance-and-authorship).
+
 The DevTools README documents these server commands:
 
     /devtools status

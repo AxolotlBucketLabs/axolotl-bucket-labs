@@ -15,6 +15,8 @@ src/Vendor/PluginName/
 
 Do not add `resources/`, tests, Composer, or a new framework just because a historical corpus contains them. Add them when the feature or repository workflow needs them.
 
+Before adding or editing `plugin.yml` author metadata, verify whether the repository is an original AxolotlBucketLabs project or an upstream fork. Follow the shared [manifest provenance and authorship rules](project-model.md#manifest-provenance-and-authorship).
+
 ## Lifecycle and boundaries
 
 - Keep `onEnable()` focused on loading configuration, creating services, registering listeners/commands, and scheduling required tasks.

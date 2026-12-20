@@ -16,6 +16,8 @@ Inspect and preserve the repository's `virion.yml` contract, especially:
 - Confirm library dependencies.
 - Confirm any resource or build metadata required by the target DevTools or VirionTools version.
 
+Before changing `author` or `authors`, verify whether the repository is an original AxolotlBucketLabs project or an upstream fork. Apply the shared [manifest provenance and authorship rules](project-model.md#manifest-provenance-and-authorship). Both fields are required by AxolotlBucketLabs policy, with `author` immediately above `authors`.
+
 Keep PHP namespace, directory layout, Composer autoload, `antigen`, and consumer examples consistent. A namespace collision is a packaging bug, not a cosmetic issue.
 
 ## API design
