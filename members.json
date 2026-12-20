@@ -30,6 +30,13 @@
         "lab-member",
         "lab-maintainer"
       ]
+    },
+    {
+      "discord": "ivancraft623",
+      "github": "https://github.com/IvanCraft623",
+      "roles": [
+        "lab-fellow"
+      ]
     }
   ]
 }
