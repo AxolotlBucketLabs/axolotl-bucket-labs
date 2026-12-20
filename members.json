@@ -37,6 +37,13 @@
       "roles": [
         "lab-fellow"
       ]
+    },
+    {
+      "discord": "goodbritt14",
+      "github": "https://github.com/HydroGames-dev",
+      "roles": [
+        "lab-member"
+      ]
     }
   ]
 }
