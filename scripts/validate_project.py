@@ -28,7 +28,9 @@ LOWERCASE_BULLET_RE = re.compile(r"^\s*[-*+]\s+[a-z]")
 LABEL_PROSE_RE = re.compile(
     r"^\s*(?:Status|Result|Verification|Notes|Reason|Output|Summary)\s*:\s+\S"
 )
-RESEARCH_CONTEXT_RE = re.compile(r"(?i)\bPoggit\b|992c5ba4211252d202d8d4e8aac080c6")
+RESEARCH_CONTEXT_RE = re.compile(
+    r"(?i)(?<![.\w])Poggit\b|992c5ba4211252d202d8d4e8aac080c6"
+)
 FULL_SHA_RE = re.compile(r"^[0-9a-f]{40}$")
 VERSION_COMMENT_RE = re.compile(r"^v[0-9]+(?:\.[0-9]+){0,2}(?:[-+][0-9A-Za-z.-]+)?$")
 MUTABLE_ACTION_REFS = {"HEAD", "develop", "dev", "latest", "main", "master"}

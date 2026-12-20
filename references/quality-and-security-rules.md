@@ -17,6 +17,13 @@ Use this reference for implementation and code review. These rules primarily gui
 - Keep virion dependencies explicit in `virion.yml`, `composer.json`, `devtools.yml`, or the repository's actual build metadata.
 - After packaging, inspect the artifact for namespace collisions, missing shaded code, and resources that were declared but not included.
 
+## PHP and static analysis baseline
+
+- For a new or substantially updated AxolotlBucketLabs plugin, virion, or reusable PHP library, use PHP 8.4 as the minimum and default build runtime unless the user selects another target or an authoritative dependency requires a different range. Follow [official-sources.md](official-sources.md#php-baseline-and-project-default) for the exact compatibility policy.
+- Configure PHPStan at level `max` for the plugin or library being changed and each related dependency updated as part of the task.
+- Fix findings at their source. Do not add a baseline, ignore, or lower analysis level just to make the command pass unless the user authorizes a documented exception.
+- Keep this baseline scoped to plugin, virion, and reusable PHP library work. Do not add PHP or PHPStan requirements to documentation-only or unrelated organization configuration changes.
+
 ## Must: protect the server thread
 
 - Do not perform blocking HTTP, cURL, MySQL, heavy SQLite, or other wait-for-I/O operations on the main thread during normal gameplay.

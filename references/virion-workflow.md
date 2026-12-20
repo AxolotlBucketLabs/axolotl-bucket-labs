@@ -33,6 +33,8 @@ Keep PHP namespace, directory layout, Composer autoload, `antigen`, and consumer
 
 Composer and Virion describe different contracts. Composer identifies a PHP package, its dependencies, and its autoload rules. `virion.yml` identifies the server-facing reusable package, its antigen, version, and API requirements. When both modes are supported, keep their namespace, source layout, version, and dependency declarations consistent. Do not count development-only Composer metadata as a documented consumer integration.
 
+For an Axolotl-PM library or virion that needs packaging, use AxolotlBucketLabs DevTools `@latest` as described in the [DevTools workflow](devtools-workflow.md). Remove legacy `.poggit.yml` and Pharynx build wiring during migration. Keep Composer when it is a supported consumer package or provides project dependencies.
+
 Verify both development and production modes:
 
 - Verify folder-plugin development with a shared virion source.
@@ -50,7 +52,7 @@ A virion README should answer:
 1. What problem does the library solve?
 2. Is it a standalone plugin? Usually no.
 3. What PHP, API, extension, and consumer-build requirements apply?
-4. How is it installed through DevTools/VirionTools or Composer?
+4. How is it built with DevTools for Axolotl-PM or consumed through Composer when supported?
 5. What is the smallest working usage example?
 6. What are the public API and lifecycle calls?
 7. What limitations, compatibility gaps, or resource conflicts exist?

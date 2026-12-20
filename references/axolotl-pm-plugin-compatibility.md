@@ -7,7 +7,7 @@ A request to document or systematize this workflow authorizes documentation work
 
 ## Set the requested boundary
 
-Before editing, record the target plugin, its upstream repository, the requested Axolotl-PM version, the intended local directories, and the requested branch. Identify any dependencies, integrations, locales, and tests the user named.
+Before editing, record the target plugin or library, its upstream repository when applicable, the requested Axolotl-PM version or latest stable default, the intended local directories, and the requested branch. Identify any dependencies, integrations, locales, and tests the user named.
 
 Treat requests such as "use the latest API", "update every dependency", "audit every issue", "integrate this add-on", or "support 14 languages" as separate scope items. Confirm that each item applies to the selected plugin instead of assuming it does.
 
@@ -17,19 +17,23 @@ When the user requests local-only work, keep the work local. Do not create an or
 
 Inspect the upstream repository's owner, default branch, license, current source revision, manifests, README, contributor instructions, build files, dependencies, tests, open and closed issues, and pull requests. Check the local Git status before updating anything. Preserve existing user changes and local commits.
 
-Resolve the Axolotl-PM target from the actual `axolotl-pm/PocketMine-MP` source or package. Do not use the upstream `pmmp/PocketMine-MP` project as a substitute. Record the exact Axolotl-PM API release or commit, PHP version, required extensions, and server revision used for validation. Keep the plugin API floor, the development dependency, and the server revision tested as separate facts.
+Resolve the Axolotl-PM target from the actual `axolotl-pm/PocketMine-MP` source or package. Unless the user selects another target, use the latest stable Axolotl-PM release or stable source revision available when work begins. Do not use the upstream `pmmp/PocketMine-MP` project as a substitute. Record the exact Axolotl-PM API release or commit, PHP version, required extensions, and server revision used for validation. Keep the plugin API floor, the development dependency, and the server revision tested as separate facts.
 
 For server workspaces, place the plugin in `plugins/<PluginName>/` and shared local libraries in `virions/<LibraryName>/` when those locations match the workspace's build and runtime model. Confirm each directory is its own intended project or dependency checkout. Do not create extra clones or duplicate a library without a current consumer.
 
 ## Review dependencies and licenses
 
-Trace direct and transitive dependencies from manifests, Composer files, lockfiles, build declarations, source imports, and runtime integrations. Check AxolotlBucketLabs for an existing maintained dependency before updating or cloning another copy. Update a related project only when the plugin depends on its behavior or the requested compatibility work requires the change.
+Trace direct and transitive dependencies from manifests, Composer files, lockfiles, build declarations, source imports, and runtime integrations. Check [`projects.json`](../projects.json) and the maintained AxolotlBucketLabs repositories first. Prefer an existing organization library or virion when its API, license, server support, and PHP range fit the consumer. Do not add an external equivalent or clone another copy until that check is complete. Update a related project only when the plugin depends on its behavior or the requested compatibility work requires the change.
 
 Inspect each dependency's supported server and PHP versions, current revision, license, tests, and packaging model. Keep Composer and Virion consumption distinct. Make dependency manifests, lockfiles, autoloading, and DevTools declarations agree.
 
 Preserve each source project's license and attribution. Include the required notices when integrating code from another project. A missing upstream license does not permit copying its source. Choose a suitable license for new original code only when the repository owner has authority and the user delegates that choice.
 
-When the user requests a moving channel such as DevTools `@latest`, resolve it at task time. Record the exact release or commit selected and confirm that it supports the target Axolotl-PM and PHP versions. Use the build commands and artifact checks in the [DevTools workflow](devtools-workflow.md).
+For Axolotl-PM plugin and virion work that needs packaging, resolve AxolotlBucketLabs DevTools `@latest` at task time. Confirm that it supports the selected Axolotl-PM revision and PHP 8.4, then record the exact release and commit. Pin the resolved version in reproducible CI and release workflows. Follow the [DevTools workflow](devtools-workflow.md) and remove `.poggit.yml` and Pharynx-based build wiring when migrating to this path.
+
+## Remove legacy marketplace and Pharynx build configuration
+
+When migrating an Axolotl-PM plugin or library to the organization build path, remove `.poggit.yml` and legacy Pharynx build commands, workflow steps, and configuration. Keep `virion.yml` when the project still provides a virion. Do not remove a runtime library only because it was historically built or distributed through Pharynx. Retain the old distribution path only when the user explicitly requires it.
 
 ## Audit all upstream issues and pull requests
 
@@ -67,7 +71,7 @@ Read the current Bedrock Engineering Suite validation guide before testing becau
 
 ## Run quality checks and inspect the build
 
-Configure PHPStan at level `max` for the plugin and each dependency updated as part of the task. Fix reported type and behavior problems at their source. Do not hide findings with ignores or a baseline unless the user specifically authorizes an exception and the reason is documented.
+Configure PHPStan at level `max` for the plugin or library being changed and each related dependency updated as part of the task. Use PHP 8.4 as the minimum and default build runtime for a new or substantially migrated AxolotlBucketLabs project, following [official-sources.md](official-sources.md#php-baseline-and-project-default). Fix reported type and behavior problems at their source. Do not hide findings with ignores or a baseline unless the user specifically authorizes an exception and the reason is documented.
 
 Run the repository's relevant static analysis, PHP syntax checks, automated tests, and supported database checks. Use a disposable server for runtime checks. Exercise every command and form required by the user. Build through the selected DevTools revision and inspect the artifact's manifest, source, resources, translations, and bundled namespaces.
 

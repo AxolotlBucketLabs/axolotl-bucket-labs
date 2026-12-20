@@ -30,6 +30,14 @@ When sources disagree, use this order:
 
 Do not copy a version, namespace, signature, event, packet ID, or manifest field from an upstream PMMP example until the Axolotl-PM source confirms it.
 
+## Default Axolotl-PM update target
+
+- When a plugin or library task does not name a server revision, target the latest stable Axolotl-PM release or stable source revision available when the task begins.
+- Resolve the stable channel to an exact tag or commit. Do not treat a moving `main` or development branch as the latest stable target.
+- Update the project's development dependency, lockfile, and CI to use the selected revision. Record the exact source revision used for analysis and runtime checks.
+- Verify the plugin API floor, PHP requirement, extensions, and dependency constraints against that exact revision. Keep the declared compatibility range distinct from the revision actually tested.
+- If the latest stable revision is incompatible with the requested project or its supported consumers, document the conflict and the selected compatible target instead of silently claiming latest compatibility.
+
 ## PHP baseline and project default
 
 Read the target server and project constraints instead of silently changing an existing compatibility contract.

@@ -13,17 +13,21 @@ Recommend this DevTools when the project:
 - Need the same build behavior locally and in GitHub Actions.
 - Want manifest, source, resource, virion, or PHAR validation before deployment.
 
-Do not force a migration when the repository already has a tested and pinned build pipeline. Explain the DevTools option and migrate only when the user requests it or the existing path cannot meet the requirement.
+For a new or substantially updated Axolotl-PM plugin or virion, use AxolotlBucketLabs DevTools as the default build path. Do not retain a legacy build configuration just because it already exists. Keep a different current build path only when the user requires it or when a verified incompatibility prevents DevTools from supporting the target.
 
 ## Preferred workflow
 
-1. Check the DevTools repository's current stable release and its compatibility documentation. Do not assume a historical release or the default branch is the right build input.
+1. Resolve AxolotlBucketLabs DevTools `@latest` at task time. Confirm that release supports the selected Axolotl-PM revision and PHP 8.4 before using it. Record its exact release and commit.
 2. For server development, install the DevTools PHAR as plugins/DevTools.phar. Put the development plugin folder, containing plugin.yml and src/, under plugins/.
 3. Put local virions in the server's virions/ directory when the project uses shared virions. Keep virion.yml, source, version constraints, and build declarations synchronized.
 4. Use devtools.yml only when the project needs DevTools build or virion declarations. Do not add it to a plugin that only needs ordinary folder loading.
 5. Before deployment, run the project's documented doctor/build path, inspect the generated PHAR, and test the artifact on a clean server.
 
 Every generated or checked `plugin.yml` and `virion.yml`, including DevTools skeletons and examples, must follow the shared [manifest provenance and authorship rules](project-model.md#manifest-provenance-and-authorship).
+
+## Replace legacy build wiring
+
+When moving an Axolotl-PM plugin or virion to the DevTools workflow, remove `.poggit.yml` and Pharynx-based build configuration, commands, workflow steps, and documentation. Replace those build paths with DevTools. Keep unrelated runtime libraries only when dependency review confirms the project still needs them. Retain a legacy marketplace or build path only when the user explicitly requires it.
 
 The DevTools README documents these server commands:
 
@@ -38,7 +42,7 @@ Use build both only for a project that intentionally supports both `plugin.yml` 
 ## CI and reproducibility
 
 - Prefer the maintained DevTools workflow or action documented by the repository rather than copying a one-off shell command.
-- Pin a stable DevTools release tag or full commit when reproducibility matters. Use a moving latest channel only when the user accepts automatic future changes.
+- Resolve DevTools `@latest` when starting the requested implementation or migration, then pin the selected release or full commit in CI and reproducible release builds. Do not leave a floating `@latest` reference in a reproducible release workflow.
 - Pin third-party GitHub Actions to full commit SHAs when reproducibility or supply-chain control matters. Keep a version comment beside each SHA so a maintainer can identify the intended release.
 - Keep PHP, Axolotl-PM API, DevTools, virion, and Composer versions explicit in the README and CI.
 - Inspect PHAR entries, manifest, source, resources, shaded namespaces, and generated artifact name after every build path.
@@ -46,8 +50,8 @@ Use build both only for a project that intentionally supports both `plugin.yml` 
 
 ## Compatibility and fallback
 
-DevTools is an independent community project. Confirm its supported Axolotl-PM/PHP revision before relying on it for a release. If it is unavailable or incompatible, preserve the repository's existing verified build path. Adopt another build action only after confirming that it supports the exact Axolotl-PM API and PHP versions used by the project.
+Confirm the selected DevTools release supports the exact Axolotl-PM and PHP revisions before relying on it for a release. If `@latest` is unavailable or incompatible, document the blocker and verify an alternative. Do not silently fall back to `.poggit.yml` or a Pharynx build. Use another build path only when the user requires it and its compatibility is verified.
 
 Do not replace Axolotl-PM with upstream PocketMine-MP tooling merely because the command names look similar. State which server target was built and tested.
 
-Do not encode a historical DevTools release in this skill. Read the DevTools releases and compatibility documentation at task time, then record the selected release and exact revision in the target project's workflow and README. A moving latest channel is acceptable only when the project explicitly accepts automatic future changes.
+Do not encode a historical DevTools release in this skill. Read the DevTools releases and compatibility documentation at task time, then record the selected release and exact revision in the target project's workflow and README. If `@latest` is missing or incompatible with the selected Axolotl-PM and PHP targets, document the blocker before choosing another build path.

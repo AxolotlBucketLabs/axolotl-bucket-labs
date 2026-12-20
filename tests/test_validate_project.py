@@ -157,6 +157,13 @@ class MarkdownPolicyTests(unittest.TestCase):
             with self.assertRaisesRegex(SystemExit, "research-only context"):
                 VALIDATOR.validate_context_boundaries(root)
 
+    def test_poggit_config_filename_is_allowed(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.write_prose_fixture(root, "# Example\n\nRemove `.poggit.yml` when migrating.\n")
+
+            VALIDATOR.validate_context_boundaries(root)
+
 
 class ProjectDataTests(unittest.TestCase):
     def write_registries(self, root: Path, role: str = "lab-founder") -> None:
