@@ -32,6 +32,7 @@ Read only the references that match the task.
 | Unfamiliar project, target, or integration mode | [project-discovery.md](references/project-discovery.md), plus [project-model.md](references/project-model.md) when the project role is unclear. |
 | Axolotl-PM API, PHP, or protocol evidence | [official-sources.md](references/official-sources.md). |
 | Plugin lifecycle, commands, events, configuration, or permissions | [plugin-workflow.md](references/plugin-workflow.md). |
+| Porting or maintaining a third-party plugin for Axolotl-PM | [axolotl-pm-plugin-compatibility.md](references/axolotl-pm-plugin-compatibility.md), plus the plugin, quality, dependency, and DevTools references that match the task. |
 | Virion or reusable PHP library | [virion-workflow.md](references/virion-workflow.md), plus [style-and-naming.md](references/style-and-naming.md) for code style. |
 | Axolotl-PM core source or tooling | [axolotl-pm-core-style.md](references/axolotl-pm-core-style.md). Use this only for the server core. |
 | Runtime behavior, security, testing, performance, or compatibility | [quality-and-security-rules.md](references/quality-and-security-rules.md). |
