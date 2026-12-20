@@ -1,7 +1,7 @@
 
 # Maintaining an existing plugin for Axolotl-PM
 
-Use this workflow when a user asks to adopt, port, or update an existing plugin for Axolotl-PM. Read it with the [project discovery](project-discovery.md), [official sources](official-sources.md), [plugin workflow](plugin-workflow.md), [quality and security rules](quality-and-security-rules.md), [Virion workflow](virion-workflow.md), [DevTools workflow](devtools-workflow.md), and [README and release workflow](readme-release.md) references that apply to the task.
+Use this workflow when a user asks to adopt, port, or update an existing plugin for Axolotl-PM. Read it with the [project discovery](project-discovery.md), [official sources](official-sources.md), [plugin workflow](plugin-workflow.md), [quality and security rules](quality-and-security-rules.md), [Virion workflow](virion-workflow.md), [DevTools workflow](devtools-workflow.md), [localization workflow](localization-workflow.md), and [README and release workflow](readme-release.md) references that apply to the task.
 
 A request to document or systematize this workflow authorizes documentation work. It does not authorize updating a plugin's source code. Apply only the migration steps the user asks you to carry out.
 
@@ -55,9 +55,7 @@ Search an unavailable companion project through its forks and credible archives 
 
 ## Keep localization complete
 
-Use the exact locale list requested by the user or already supported by the target project. Do not infer a locale list from a requested count. When the user requires manual translations, do not use a machine translation API or tool.
-
-Translate each message in context and keep all locale files aligned with the source language's keys, placeholders, command names, permissions, and formatting tokens. Check every translation for missing keys, extra keys, and changed placeholders. Report the languages that were actually reviewed.
+Use the [localization workflow](localization-workflow.md) for translation and review. Keep the exact locale list requested by the user or already supported by the target project. Do not infer a locale list from a requested count. Translate in context without machine-translation APIs or tools, and have a reviewer check the result. Keep locale files aligned with the source language's keys, placeholders, command names, permissions, and formatting tokens. Report the languages that were actually reviewed.
 
 ## Test commands and forms with Bedrock Engineering Suite
 

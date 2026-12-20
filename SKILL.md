@@ -39,6 +39,7 @@ Read only the references that match the task.
 | Runtime behavior, security, testing, performance, or compatibility | [quality-and-security-rules.md](references/quality-and-security-rules.md). |
 | DevTools, packaging, or build CI | [devtools-workflow.md](references/devtools-workflow.md). |
 | Documentation, releases, or repository metadata | [readme-release.md](references/readme-release.md), [writing-style.md](references/writing-style.md), [repository-lifecycle.md](references/repository-lifecycle.md), and [repository-publishing.md](references/repository-publishing.md). Read [public-release-review.md](references/public-release-review.md) only for a public submission. |
+| Localization, translation, or locale review | [localization-workflow.md](references/localization-workflow.md). |
 | Organization roles, access, records, or rulesets | [organization-policy.md](references/organization-policy.md). |
 | Organization-wide repository, README, badge, or release audit | [organization-audit.md](references/organization-audit.md), [project-model.md](references/project-model.md), [readme-release.md](references/readme-release.md), and [repository-lifecycle.md](references/repository-lifecycle.md). |
 
