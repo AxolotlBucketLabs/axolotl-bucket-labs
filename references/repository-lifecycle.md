@@ -104,6 +104,22 @@ A normal GitHub release description should usually contain:
 
 Keep verification proportional. A short statement that names the relevant checks is enough for an ordinary release. A detailed evidence record belongs in a release review or audit when the project requires one.
 
+## Match release notes to the artifact
+
+Use the same direct, modest house voice across projects. Lead with the user-visible result, then include only the details a consumer needs. Headings such as `Added`, `Fixed`, and `Compatibility` are useful when they make a release easier to scan, but do not require every project to use identical headings or prose structure. Follow [writing-style.md](writing-style.md) and the role-specific README guidance in [readme-release.md](readme-release.md).
+
+| Artifact | Emphasize in release notes |
+| --- | --- |
+| Plugin | User-visible behavior, server and PHP compatibility, and changes to commands, permissions, configuration, storage, or installation. Call out required migrations and breaking behavior. |
+| Library or Virion | Public API changes, compatibility with consumers, dependency changes, and which Composer or Virion output is available. Include a migration example when callers must change code. |
+| Developer tool, GitHub Action, or reusable workflow | Changed invocation, inputs, outputs, permissions, supported runners or events, and caller updates. Identify the published action or tool version when one exists. |
+| Catalog, dataset, or sample pack | What content changed, its provenance or license when relevant, schema or format compatibility, and how consumers can identify or update the snapshot. Use a content hash or snapshot identity when that is the project's actual contract. |
+| Organization configuration, platform, or skill | The policy, settings, or guidance that changed and which maintainers or users need to act. Publish a release only when the project has a versioned or pinned distribution contract. |
+
+Do not require a software release for a repository whose maintained contract is a branch, a GitHub configuration source, or unversioned guidance. If consumers pin versions or download artifacts, use the version or snapshot identity that matches that contract. SemVer remains appropriate for public APIs and versioned plugin behavior, but content snapshots do not need artificial SemVer when they promise no stable API or schema.
+
+Release note length and Markdown layout can vary with the change. Keep shared expectations around truthful titles, user impact, compatibility, migration detail, and links to real artifacts. Do not fill notes with routine commits, internal work logs, or a fixed heading set that has no content.
+
 Build and verify the candidate from the exact commit intended for release. Create or move the tag only after the artifact, manifest, resources, dependencies, and runtime entry point have been checked. Do not rebuild different bytes after verification and call them the same release.
 
 Before creating a release, perform a version consistency check:

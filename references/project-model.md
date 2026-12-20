@@ -22,6 +22,14 @@ An API inside a plugin does not automatically make the repository a library. Cla
 
 List an integration mode only when the project documents and maintains that consumer path. Do not infer Composer support from `composer.json` alone, infer a library role from Composer's `type`, or infer standalone plugin behavior from the existence of PHP classes that use PocketMine APIs.
 
+## Roles, integrations, and delivery
+
+Roles describe what a project provides. Integration modes describe how a consumer uses its code or tooling. Neither one proves that the repository publishes a downloadable release, package, dataset snapshot, or other artifact.
+
+When reviewing presentation or releases, identify the maintained delivery path from the README, manifests, workflows, registries, release assets, and actual consumer instructions. A plugin can be distributed through a release, marketplace, or another documented channel. A configuration repository may be applied from its default branch. A dataset may publish content-addressed snapshots. Record and describe only the paths that the project actually maintains.
+
+Use the primary reader and the actual output to shape the README and release notes. Projects with multiple roles or outputs can share an identity and house voice while keeping distinct installation, compatibility, versioning, and migration instructions for each consumer path. See [readme-release.md](readme-release.md) and [repository-lifecycle.md](repository-lifecycle.md) for those presentation rules.
+
 ## Choosing a combination
 
 - A PocketMine-family library commonly pairs Composer metadata and autoloading with a virion manifest. Composer describes PHP package identity, dependencies, and autoloading. The virion manifest describes the server-specific package identity and compatibility contract. They serve different consumers and should agree on namespace, source layout, version, and dependencies.
