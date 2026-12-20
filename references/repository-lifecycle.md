@@ -104,6 +104,44 @@ A normal GitHub release description should usually contain:
 
 Keep verification proportional. A short statement that names the relevant checks is enough for an ordinary release. A detailed evidence record belongs in a release review or audit when the project requires one.
 
+### Maintained forks
+
+Every verified upstream fork that publishes versioned artifacts must keep a detailed `CHANGELOG.md`. For each published version, explain its source baseline and the changes maintained by AxolotlBucketLabs. Use the fork classification in [project-model.md](project-model.md) before describing a repository as a fork.
+
+- Record the exact upstream release or tag and source commit included in each version. Link to the upstream release or tag and commit when those pages are available. If the change uses selected upstream commits instead of a release snapshot, identify those commits.
+- Separate notable upstream changes included in the fork from changes made by AxolotlBucketLabs. Only list upstream changes that are present in the released fork.
+- Describe additions and fixes in terms of their user-visible behavior. For a fix, state what was broken and what the version now does. Mention an issue or upstream report when it helps readers trace the change.
+- Include compatibility changes, breaking behavior, security fixes, and migration steps when they apply. Keep claims tied to the released source and verified behavior.
+- Omit empty sections and routine commit lists. Link release notes to the detailed changelog when they summarize a larger version history.
+
+Replace the placeholders with the verified version, date, upstream links, and changes. Keep only sections that contain real changes.
+
+```markdown
+## [FORK_VERSION] - YYYY-MM-DD
+
+**Upstream baseline:** [UPSTREAM_VERSION](https://github.com/UPSTREAM_OWNER/UPSTREAM_REPO/releases/tag/UPSTREAM_VERSION), commit [UPSTREAM_SHA](https://github.com/UPSTREAM_OWNER/UPSTREAM_REPO/commit/UPSTREAM_SHA)
+
+### Upstream changes included
+
+- Summarize a notable upstream change that is present in this fork.
+
+### AxolotlBucketLabs changes
+
+#### Added
+
+- Describe a user-visible addition.
+
+#### Fixed
+
+- Describe what was broken and what this fork version fixes.
+
+### Compatibility and migration
+
+- State a changed compatibility requirement or a required consumer action.
+```
+
+First-party AxolotlBucketLabs projects use the general changelog guidance above. Do not add an upstream baseline or describe local work as fork maintenance unless the project model confirms that relationship.
+
 ## Match release notes to the artifact
 
 Use the same direct, modest house voice across projects. Lead with the user-visible result, then include only the details a consumer needs. Headings such as `Added`, `Fixed`, and `Compatibility` are useful when they make a release easier to scan, but do not require every project to use identical headings or prose structure. Follow [writing-style.md](writing-style.md) and the role-specific README guidance in [readme-release.md](readme-release.md).

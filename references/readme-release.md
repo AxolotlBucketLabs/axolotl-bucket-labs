@@ -120,6 +120,8 @@ Historical marketplace metadata can explain how an older project was built. When
 
 Use a candidate-first release process when the project publishes versioned artifacts.
 
+Every verified upstream fork that publishes versioned artifacts must keep a detailed `CHANGELOG.md` with a version-by-version maintenance record. Record the source baseline and separate inherited upstream changes from AxolotlBucketLabs changes as described in [repository lifecycle](repository-lifecycle.md#maintained-forks).
+
 - Identify the repository's source of truth for the version. Do not update several version fields independently when one manifest or release configuration already owns it.
 - Build the candidate from the exact commit that is intended for release. Record the commit, artifact name, version, and relevant dependency revisions.
 - Verify the candidate artifact, manifest, resources, dependencies, namespace shading, and runtime entry point before creating or moving a release tag.
