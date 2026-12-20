@@ -4,6 +4,8 @@
 
 This repository is the canonical operating guide for AI agents working on AxolotlBucketLabs projects. It centers on Axolotl-PM and stores the organization's declared roles, project assignments, and GitHub ruleset exports. Organization policy applies only to repositories owned by AxolotlBucketLabs.
 
+Read [Why I Maintain AxolotlBucketLabs](PURPOSE.md) for the founder's personal motivation and approach to project maintenance.
+
 ## For AI agents
 
 When a user shares this repository for work on an AxolotlBucketLabs project, use it as the project's operating guide.
